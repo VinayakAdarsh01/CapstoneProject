@@ -9,7 +9,7 @@ pipeline {
         stage('Clone') {
             steps {
                 echo 'Cloning repository...'
-                git branch: 'main', url: 'https://github.com/VinayakAdarsh01/CapstoneProject1.git'
+                git branch: 'main', url: 'https://github.com/VinayakAdarsh01/CapstoneProject.git'
             }
         }
 
